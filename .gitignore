@@ -6,3 +6,9 @@ data/
 models/
 venv/
 .vscode/
+mlflow.db
+logs/
+checkpoints/
+models/
+__pycache__/
+*.pyc
